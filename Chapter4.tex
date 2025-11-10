@@ -1,0 +1,22 @@
+\section{Main Descriptors of a Random Variable}
+
+The complete description of a random variable is contained in its probability law (probability distribution: PMF, PDF or CDF). However, the dominant features of the behavior of a random variable are often sufficient for engineering purposes. One or more simple members are used in place of a whole probability density functions. 
+
+\subsection{Moments of a Random Variable}
+
+For a continuous random variable,
+$$E[x^m] = \int_{-\infty}^{\infty} x^m f_x\left(x\right)  dx$$
+
+where \begin{align*}
+	E[x^m] &: \text{expected value, average value, or mean value} \\
+	m &: \text{moment of order of the random variable $X$, with respect to the origin}\\
+	f_x\left(x\right) &: \text{weighting function} \\
+	f_x\left(x\right)  dx &: \text{\textbf{weighted integral} of $x^m$}
+\end{align*}
+
+For a discrete random variable,
+$$E[x^m] = \sum_{-\infty}^{\infty} x_i^m p_x\left(x_i\right)$$
+where the variables represent basically the same thing, but the moment is now a \textbf{weighted sum}.
+
+Now what exactly is $m$? It describes the \textbf{order} of a specific moment. 
+
